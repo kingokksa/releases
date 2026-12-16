@@ -1,3 +1,11 @@
 {
-  "projects": {}
+  "projects": {
+    "mysync": {
+      "version": "0.1.0",
+      "tag": "mysync-v0.1.0",
+      "released_at": "2026-12-16T13:55:23Z",
+      "latest": "projects/mysync/latest.json",
+      "release_url": "https://github.com/kingokksa/releases/releases/tag/mysync-v0.1.0"
+    }
+  }
 }
